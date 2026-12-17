@@ -1,0 +1,11 @@
+lang/
+.lang/
+
+# Secret API keys
+.env
+
+myenv/
+
+# Python cache files
+__pycache__/
+*.pyc
